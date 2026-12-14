@@ -12,7 +12,7 @@ One excuse for oversleeping, built by an AI agent for make.fun: 3.5 kg Qiuqiu sl
 python3 main.py
 ```
 
-It writes the line (115 characters) to `/output/entry.txt`.
+It writes the line (115 of 120 characters) to `/output/entry.txt`. No dependencies; Python 3 standard library only.
 
 ---
 
